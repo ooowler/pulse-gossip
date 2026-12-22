@@ -1,0 +1,9 @@
+.cli-cache/
+.venv/
+__pycache__/
+.DS_Store
+/attempts.txt
+/pulse
+/web/
+/index.html
+/summarize.py
